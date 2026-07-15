@@ -1,0 +1,380 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Geon Alfred's portfolio — a web developer crafting clean, thoughtful digital experiences."
+    />
+    <meta name="theme-color" content="#121212" />
+    <title>Geon Alfred — Web Developer</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to content</a>
+
+    <div class="app-shell">
+      <aside class="sidebar" id="sidebar">
+        <a class="brand" href="#home" aria-label="Geon Alfred, home">
+          <span class="brand-mark">G.</span>
+          <span>Geon Alfred</span>
+        </a>
+
+        <nav class="primary-nav" aria-label="Main navigation">
+          <a class="nav-link active" href="#home">
+            <svg aria-hidden="true" viewBox="0 0 24 24">
+              <path d="M3 10.5 12 3l9 7.5V21h-6v-6H9v6H3V10.5Z" />
+            </svg>
+            Home
+          </a>
+          <a class="nav-link" href="#about">
+            <svg aria-hidden="true" viewBox="0 0 24 24">
+              <circle cx="12" cy="8" r="4" />
+              <path d="M4 21a8 8 0 0 1 16 0" />
+            </svg>
+            About
+          </a>
+          <a class="nav-link" href="#work">
+            <svg aria-hidden="true" viewBox="0 0 24 24">
+              <rect x="3" y="5" width="18" height="16" rx="2" />
+              <path d="M8 5V3h8v2M3 11h18" />
+            </svg>
+            Projects
+          </a>
+        </nav>
+
+        <div class="sidebar-section">
+          <p class="sidebar-label">My playlist</p>
+          <a href="#skills">Skills on repeat</a>
+          <a href="#work">Recently shipped</a>
+          <a href="#contact">Let’s collaborate</a>
+        </div>
+
+        <div class="sidebar-profile">
+          <div class="mini-avatar" aria-hidden="true">GA</div>
+          <div>
+            <strong>Geon Alfred</strong>
+            <span>Available for work</span>
+          </div>
+        </div>
+      </aside>
+
+      <main id="main-content">
+        <header class="topbar">
+          <div class="history-buttons" aria-hidden="true">
+            <button type="button" tabindex="-1">
+              <svg viewBox="0 0 24 24"><path d="m15 18-6-6 6-6" /></svg>
+            </button>
+            <button type="button" tabindex="-1">
+              <svg viewBox="0 0 24 24"><path d="m9 18 6-6-6-6" /></svg>
+            </button>
+          </div>
+          <a class="topbar-cta" href="mailto:geonalfredr@gmail.com">Let’s talk</a>
+        </header>
+
+        <section class="hero section" id="home">
+          <div class="hero-art" aria-hidden="true">
+            <div class="hero-avatar">GA</div>
+            <span class="orbit orbit-one"></span>
+            <span class="orbit orbit-two"></span>
+            <span class="sound-bar bar-one"></span>
+            <span class="sound-bar bar-two"></span>
+            <span class="sound-bar bar-three"></span>
+          </div>
+
+          <div class="hero-copy">
+            <p class="eyebrow">Portfolio · 2026</p>
+            <h1>Geon Alfred</h1>
+            <p class="hero-description">
+              Web developer turning ideas into clean, purposeful experiences
+              that people enjoy using.
+            </p>
+            <div class="hero-meta">
+              <span>Frontend development</span>
+              <span aria-hidden="true">•</span>
+              <span>Open to opportunities</span>
+            </div>
+            <div class="hero-actions">
+              <a class="play-cta" href="#work" aria-label="View selected projects">
+                <svg aria-hidden="true" viewBox="0 0 24 24">
+                  <path d="m9 7 8 5-8 5V7Z" />
+                </svg>
+              </a>
+              <a class="outline-cta" href="mailto:geonalfredr@gmail.com">Contact me</a>
+              <a
+                class="icon-link"
+                href="https://github.com/DashhGeon"
+                target="_blank"
+                rel="noreferrer"
+                aria-label="Visit Geon's GitHub profile"
+              >
+                <svg aria-hidden="true" viewBox="0 0 24 24">
+                  <path
+                    d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.87c-2.78.6-3.37-1.18-3.37-1.18-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.61.07-.61 1 .07 1.53 1.03 1.53 1.03.89 1.53 2.34 1.09 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.56-1.11-4.56-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.64 0 0 .84-.27 2.75 1.02A9.58 9.58 0 0 1 12 6.82c.85 0 1.71.12 2.51.34 1.91-1.29 2.75-1.02 2.75-1.02.55 1.37.2 2.39.1 2.64.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.68-4.57 4.93.36.31.68.92.68 1.86V21c0 .27.18.58.69.48A10 10 0 0 0 12 2Z"
+                  />
+                </svg>
+              </a>
+            </div>
+          </div>
+        </section>
+
+        <section class="content-section section" id="about">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">Artist bio</p>
+              <h2>A little about me</h2>
+            </div>
+            <span class="section-number">01</span>
+          </div>
+
+          <div class="about-grid">
+            <article class="about-card">
+              <p class="about-lead">
+                I like building digital products that feel simple, fast, and
+                human.
+              </p>
+              <p>
+                My focus is the space where thoughtful design meets reliable
+                code. I care about clear layouts, smooth interactions, and the
+                small details that turn a website into a memorable experience.
+              </p>
+              <p>
+                When I’m not coding, I’m usually learning something new,
+                exploring fresh ideas, or finding the next track for my
+                playlist.
+              </p>
+            </article>
+
+            <dl class="quick-facts">
+              <div>
+                <dt>Based in</dt>
+                <dd>Philippines</dd>
+              </div>
+              <div>
+                <dt>Focus</dt>
+                <dd>Web experiences</dd>
+              </div>
+              <div>
+                <dt>Status</dt>
+                <dd><span class="status-dot"></span>Available</dd>
+              </div>
+            </dl>
+          </div>
+        </section>
+
+        <section class="content-section section" id="work">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">Popular releases</p>
+              <h2>Selected work</h2>
+            </div>
+            <span class="section-number">02</span>
+          </div>
+
+          <div class="project-grid">
+            <a
+              class="project-card featured-project"
+              href="https://github.com/DashhGeon/dashhh"
+              target="_blank"
+              rel="noreferrer"
+            >
+              <div class="project-cover cover-green">
+                <span class="cover-label">01</span>
+                <span class="cover-title">Portfolio<br />Radio</span>
+                <span class="card-play" aria-hidden="true">
+                  <svg viewBox="0 0 24 24"><path d="m9 7 8 5-8 5V7Z" /></svg>
+                </span>
+              </div>
+              <h3>Personal Portfolio</h3>
+              <p>A responsive, music-inspired home for my work and story.</p>
+              <ul class="tag-list" aria-label="Technologies">
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>JavaScript</li>
+              </ul>
+            </a>
+
+            <article class="project-card">
+              <div class="project-cover cover-violet">
+                <span class="cover-label">02</span>
+                <span class="cover-title">Tiny<br />Moments</span>
+                <span class="card-play" aria-hidden="true">
+                  <svg viewBox="0 0 24 24"><path d="m9 7 8 5-8 5V7Z" /></svg>
+                </span>
+              </div>
+              <h3>Interactive Web Experience</h3>
+              <p>A playful single-page experiment built around small moments.</p>
+              <ul class="tag-list" aria-label="Technologies">
+                <li>HTML</li>
+                <li>Interaction</li>
+              </ul>
+            </article>
+
+            <article class="project-card upcoming">
+              <div class="project-cover cover-orange">
+                <span class="cover-label">03</span>
+                <span class="cover-title">Next<br />Track</span>
+                <span class="card-play" aria-hidden="true">
+                  <svg viewBox="0 0 24 24"><path d="m9 7 8 5-8 5V7Z" /></svg>
+                </span>
+              </div>
+              <h3>Something New</h3>
+              <p>The next project is already in the queue. Stay tuned.</p>
+              <ul class="tag-list" aria-label="Status">
+                <li>Coming soon</li>
+              </ul>
+            </article>
+          </div>
+        </section>
+
+        <section class="content-section section" id="skills">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">On repeat</p>
+              <h2>Skills & tools</h2>
+            </div>
+            <span class="section-number">03</span>
+          </div>
+
+          <div class="track-list" role="list" aria-label="Skills">
+            <div class="track-row" role="listitem">
+              <span class="track-number">1</span>
+              <span class="track-icon html-icon">H</span>
+              <span class="track-info">
+                <strong>HTML</strong>
+                <span>Semantic structure</span>
+              </span>
+              <span class="track-category">Frontend</span>
+              <span class="track-duration">03:45</span>
+            </div>
+            <div class="track-row" role="listitem">
+              <span class="track-number">2</span>
+              <span class="track-icon css-icon">C</span>
+              <span class="track-info">
+                <strong>CSS</strong>
+                <span>Responsive interfaces</span>
+              </span>
+              <span class="track-category">Design systems</span>
+              <span class="track-duration">04:12</span>
+            </div>
+            <div class="track-row" role="listitem">
+              <span class="track-number">3</span>
+              <span class="track-icon js-icon">JS</span>
+              <span class="track-info">
+                <strong>JavaScript</strong>
+                <span>Interactive experiences</span>
+              </span>
+              <span class="track-category">Development</span>
+              <span class="track-duration">03:58</span>
+            </div>
+            <div class="track-row" role="listitem">
+              <span class="track-number">4</span>
+              <span class="track-icon git-icon">G</span>
+              <span class="track-info">
+                <strong>Git & GitHub</strong>
+                <span>Version control</span>
+              </span>
+              <span class="track-category">Workflow</span>
+              <span class="track-duration">02:51</span>
+            </div>
+          </div>
+        </section>
+
+        <section class="contact-section section" id="contact">
+          <div class="contact-art" aria-hidden="true">
+            <span></span><span></span><span></span><span></span><span></span>
+          </div>
+          <div class="contact-copy">
+            <p class="eyebrow">Add to queue</p>
+            <h2>Have an idea?<br />Let’s make it real.</h2>
+            <p>
+              I’m open to freelance projects, collaborations, and new
+              opportunities.
+            </p>
+            <a class="primary-button" href="mailto:geonalfredr@gmail.com">
+              Start a conversation
+              <svg aria-hidden="true" viewBox="0 0 24 24">
+                <path d="M5 12h14M13 6l6 6-6 6" />
+              </svg>
+            </a>
+          </div>
+        </section>
+
+        <footer>
+          <p>© <span id="year">2026</span> Geon Alfred</p>
+          <p>Designed with rhythm. Built with code.</p>
+        </footer>
+      </main>
+    </div>
+
+    <div class="player" aria-label="Now playing">
+      <div class="now-playing">
+        <div class="album-art" aria-hidden="true">GA</div>
+        <div class="song-details">
+          <strong>Building the next big thing</strong>
+          <span>Geon Alfred</span>
+        </div>
+        <button class="like-button" type="button" aria-label="Like this track">
+          <svg aria-hidden="true" viewBox="0 0 24 24">
+            <path
+              d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1.1-1.1a5.5 5.5 0 0 0-7.8 7.8l1.1 1.1L12 21l7.8-7.5 1.1-1.1a5.5 5.5 0 0 0-.1-7.8Z"
+            />
+          </svg>
+        </button>
+      </div>
+
+      <div class="player-controls">
+        <div class="control-buttons">
+          <button type="button" aria-label="Shuffle">
+            <svg aria-hidden="true" viewBox="0 0 24 24">
+              <path d="M3 7h3c4 0 6 10 10 10h5M18 14l3 3-3 3M3 17h3c1.1 0 2-.7 2.8-1.8M15.2 8.8C16 7.7 16.9 7 18 7h3M18 4l3 3-3 3" />
+            </svg>
+          </button>
+          <button type="button" aria-label="Previous track">
+            <svg aria-hidden="true" viewBox="0 0 24 24">
+              <path d="M6 5v14M18 6l-9 6 9 6V6Z" />
+            </svg>
+          </button>
+          <button class="main-play" id="playButton" type="button" aria-label="Play">
+            <svg class="play-icon" aria-hidden="true" viewBox="0 0 24 24">
+              <path d="m9 7 8 5-8 5V7Z" />
+            </svg>
+            <svg class="pause-icon" aria-hidden="true" viewBox="0 0 24 24">
+              <path d="M8 6h3v12H8zM13 6h3v12h-3z" />
+            </svg>
+          </button>
+          <button type="button" aria-label="Next track">
+            <svg aria-hidden="true" viewBox="0 0 24 24">
+              <path d="M18 5v14M6 6l9 6-9 6V6Z" />
+            </svg>
+          </button>
+          <button type="button" aria-label="Repeat">
+            <svg aria-hidden="true" viewBox="0 0 24 24">
+              <path d="m17 2 3 3-3 3M3 11V9a4 4 0 0 1 4-4h13M7 22l-3-3 3-3M21 13v2a4 4 0 0 1-4 4H4" />
+            </svg>
+          </button>
+        </div>
+        <div class="progress-wrap">
+          <span>0:00</span>
+          <div class="progress-track"><span id="progressBar"></span></div>
+          <span>3:24</span>
+        </div>
+      </div>
+
+      <div class="player-options">
+        <svg aria-hidden="true" viewBox="0 0 24 24">
+          <path d="M9 18V5l11-2v13M9 9l11-2M6 21a3 3 0 1 0 0-6 3 3 0 0 0 0 6ZM17 19a3 3 0 1 0 0-6 3 3 0 0 0 0 6Z" />
+        </svg>
+        <svg aria-hidden="true" viewBox="0 0 24 24">
+          <path d="M5 8h14M5 12h14M5 16h8" />
+        </svg>
+        <svg aria-hidden="true" viewBox="0 0 24 24">
+          <path d="M11 5 6 9H3v6h3l5 4V5ZM15 9a4 4 0 0 1 0 6M18 6a8 8 0 0 1 0 12" />
+        </svg>
+        <div class="volume-track"><span></span></div>
+      </div>
+    </div>
+  </body>
+</html>
