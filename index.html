@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Calculator</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="calculator" role="application" aria-label="Calculator">
+    <!-- Display area: shows the running expression and the current entry -->
+    <div class="display">
+      <div class="display__expression" id="expression" aria-live="polite"></div>
+      <div class="display__current" id="current" aria-live="assertive">0</div>
+    </div>
+
+    <!-- Easter egg banner (hidden by default) -->
+    <div class="easter-egg" id="easterEgg" hidden>
+      🎉 Easter egg activated! Playing "Mahal Magmahal" by Esremborak 🎵
+    </div>
+
+    <!-- Button grid. data-action drives the JS behaviour. -->
+    <div class="buttons">
+      <button class="btn btn--func" data-action="clear">C</button>
+      <button class="btn btn--func" data-action="delete" aria-label="Delete">⌫</button>
+      <button class="btn btn--op" data-action="operator" data-value="/">÷</button>
+      <button class="btn btn--op" data-action="operator" data-value="*">×</button>
+
+      <button class="btn" data-action="digit" data-value="7">7</button>
+      <button class="btn" data-action="digit" data-value="8">8</button>
+      <button class="btn" data-action="digit" data-value="9">9</button>
+      <button class="btn btn--op" data-action="operator" data-value="-">−</button>
+
+      <button class="btn" data-action="digit" data-value="4">4</button>
+      <button class="btn" data-action="digit" data-value="5">5</button>
+      <button class="btn" data-action="digit" data-value="6">6</button>
+      <button class="btn btn--op" data-action="operator" data-value="+">+</button>
+
+      <button class="btn" data-action="digit" data-value="1">1</button>
+      <button class="btn" data-action="digit" data-value="2">2</button>
+      <button class="btn" data-action="digit" data-value="3">3</button>
+      <button class="btn btn--equals" data-action="equals" rowspan="2">=</button>
+
+      <button class="btn btn--zero" data-action="digit" data-value="0">0</button>
+      <button class="btn" data-action="decimal" data-value=".">.</button>
+    </div>
+  </main>
+
+  <!-- Easter egg audio. Only plays if the file exists in assets/. -->
+  <audio id="eggAudio" src="assets/mahal-magmahal.mp3" preload="none"></audio>
+
+  <script src="script.js"></script>
+</body>
+</html>

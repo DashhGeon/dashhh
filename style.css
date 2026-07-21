@@ -1,0 +1,134 @@
+/* ---------- Theme variables ---------- */
+:root {
+  --bg: #0f172a;
+  --calc-bg: #1e293b;
+  --display-bg: #0b1220;
+  --btn-bg: #334155;
+  --btn-bg-hover: #475569;
+  --op-bg: #f59e0b;
+  --op-bg-hover: #fbbf24;
+  --equals-bg: #22c55e;
+  --equals-bg-hover: #4ade80;
+  --func-bg: #64748b;
+  --func-bg-hover: #94a3b8;
+  --text: #f8fafc;
+  --muted: #94a3b8;
+}
+
+/* ---------- Base layout ---------- */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+  font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+  background: radial-gradient(circle at top, #1e293b, var(--bg));
+}
+
+/* ---------- Calculator container ---------- */
+.calculator {
+  width: 100%;
+  max-width: 360px;
+  background: var(--calc-bg);
+  border-radius: 20px;
+  padding: 20px;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5);
+}
+
+/* ---------- Display ---------- */
+.display {
+  background: var(--display-bg);
+  border-radius: 14px;
+  padding: 18px 16px;
+  margin-bottom: 14px;
+  text-align: right;
+  min-height: 96px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  overflow: hidden;
+}
+
+.display__expression {
+  color: var(--muted);
+  font-size: 1rem;
+  min-height: 1.2em;
+  word-break: break-all;
+}
+
+.display__current {
+  color: var(--text);
+  font-size: 2.4rem;
+  font-weight: 600;
+  word-break: break-all;
+}
+
+/* ---------- Easter egg banner ---------- */
+.easter-egg {
+  background: linear-gradient(90deg, #ec4899, #8b5cf6);
+  color: #fff;
+  text-align: center;
+  padding: 10px 12px;
+  border-radius: 12px;
+  margin-bottom: 14px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  animation: pop 0.4s ease;
+}
+
+@keyframes pop {
+  from { transform: scale(0.8); opacity: 0; }
+  to   { transform: scale(1); opacity: 1; }
+}
+
+/* ---------- Button grid ---------- */
+.buttons {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+}
+
+.btn {
+  border: none;
+  border-radius: 12px;
+  padding: 18px 0;
+  font-size: 1.3rem;
+  font-weight: 600;
+  color: var(--text);
+  background: var(--btn-bg);
+  cursor: pointer;
+  transition: background 0.15s ease, transform 0.05s ease;
+  user-select: none;
+}
+
+.btn:hover { background: var(--btn-bg-hover); }
+.btn:active { transform: scale(0.96); }
+
+.btn--op { background: var(--op-bg); color: #1e293b; }
+.btn--op:hover { background: var(--op-bg-hover); }
+
+.btn--func { background: var(--func-bg); }
+.btn--func:hover { background: var(--func-bg-hover); }
+
+.btn--equals {
+  background: var(--equals-bg);
+  color: #052e16;
+  grid-row: span 2;
+}
+.btn--equals:hover { background: var(--equals-bg-hover); }
+
+/* "0" spans two columns like a classic calculator */
+.btn--zero { grid-column: span 2; }
+
+/* ---------- Small screens ---------- */
+@media (max-width: 400px) {
+  .btn { padding: 16px 0; font-size: 1.15rem; }
+  .display__current { font-size: 2rem; }
+}
